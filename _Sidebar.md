@@ -1,3 +1,0 @@
-[Evaluation Planner]
-
-Qualitative analysis
